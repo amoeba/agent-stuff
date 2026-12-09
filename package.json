@@ -8,7 +8,8 @@
   "pi": {
     "extensions": [
       "./pi-extensions/garden/src/index.ts",
-      "./pi-extensions/pr-review/src/index.ts"
+      "./pi-extensions/pr-review/src/index.ts",
+      "./pi-extensions/slop-review/src/index.ts"
     ],
     "skills": [
       "./skills",
@@ -20,7 +21,7 @@
   },
   "type": "module",
   "scripts": {
-    "test": "node --experimental-strip-types --test pi-extensions/garden/src/helpers.test.ts pi-extensions/pr-review/src/*.test.ts",
+    "test": "node --experimental-strip-types --test pi-extensions/garden/src/helpers.test.ts pi-extensions/pr-review/src/*.test.ts pi-extensions/slop-review/src/*.test.ts",
     "test:pr-review": "node --experimental-strip-types --test pi-extensions/pr-review/src/*.test.ts",
     "eval:pr-review": "node --experimental-strip-types pi-extensions/pr-review/eval/run.ts",
     "typecheck": "tsc --noEmit"
