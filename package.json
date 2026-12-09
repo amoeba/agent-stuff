@@ -8,7 +8,8 @@
   "pi": {
     "extensions": [
       "./pi-extensions/garden/src/index.ts",
-      "./pi-extensions/pr-review/src/index.ts"
+      "./pi-extensions/pr-review/src/index.ts",
+      "./pi-extensions/roborev/src/index.ts"
     ],
     "skills": [
       "./skills",
